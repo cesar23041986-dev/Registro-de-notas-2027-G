@@ -1,0 +1,2 @@
+function canEdit(turno,grado,seccion,subj){if(SESSION.role==='Admin TIC')return true;return (SESSION.assign||[]).some(a=>a.turno===turno&&+a.grado===+grado&&a.seccion===seccion&&norm(a.asignatura)===norm(subj))}
+function setGrade(id,subj,period,val){DB.grades[id]=DB.grades[id]||{};DB.grades[id][period]=DB.grades[id][period]||{};if(val==='')delete DB.grades[id][period][subj];else DB.grades[id][period][subj]=QUAL.includes(subj)?val:+val;save();renderSabana(false)}

@@ -1,0 +1,1 @@
+window.CONFIG={APPS_SCRIPT_URL:'https://script.google.com/macros/s/AKfycbxsLxigwkp5UpvCK9y084IDzyN6zSyBf2tK7iIgaEOxpOB2z27pdMs1Add5WkX0_94sRA/exec',INSTITUTO:'Instituto Nacional Gaspar García Laviana'};
