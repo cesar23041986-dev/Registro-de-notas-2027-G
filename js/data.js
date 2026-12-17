@@ -1,5 +1,5 @@
-const SUBJECTS={7:['LL','LE','CCSS','CCNN','MAT','TAC','CV','DDM','EEFF','AEP'],8:['LL','LE','CCSS','CCNN','MAT','TAC','CV','DDM','EEFF','AEP'],9:['LL','LE','CCSS','CCNN','MAT','TAC','CV','DDM','EEFF','AEP'],10:['LL','LE','CCSS','QUI','FIS','MAT','CV','DDM','EEFF','AEP'],11:['LL','LE','CCSS','BIO','FIS','MAT','CV','DDM','EEFF','AEP']};
-const QUAL=['TAC','CV','DDM','EEFF','AEP']; const NAMES={LL:'Lengua y Literatura',LE:'Lengua Extranjera',CCSS:'Ciencias Sociales',CCNN:'Ciencias Naturales',MAT:'Matemática',TAC:'TAC',CV:'CV',DDM:'DDM',EEFF:'EEFF',AEP:'AEP',QUI:'Química',FIS:'Física',BIO:'Biología'};
+const SUBJECTS={7:['LL','LE','TAC','CV','DDM','EEFF','AEP','CCSS','CCNN','MAT'],8:['LL','LE','TAC','CV','DDM','EEFF','AEP','CCSS','CCNN','MAT'],9:['LL','LE','TAC','CV','DDM','EEFF','AEP','CCSS','CCNN','MAT'],10:['LL','LE','CV','DDM','EEFF','AEP','CCSS','QUI','FIS','MAT'],11:['LL','LE','CV','DDM','EEFF','AEP','CCSS','BIO','FIS','MAT']};
+const QUAL=['TAC','CV','DDM','EEFF','AEP']; const NAMES={LL:'Lengua y Literatura',LE:'Lengua Extranjera',CCSS:'Ciencias Sociales',CCNN:'Ciencias Naturales',MAT:'Matemática',TAC:'TAC',CV:'Creciendo en Valores',DDM:'Derecho y Dignidad de la Mujer',EEFF:'Educación Física',AEP:'E.A.E.P',QUI:'Química',FIS:'Física',BIO:'Biología'};
 const PERIODS=['I Corte','II Corte','I Semestre','III Corte','IV Corte','II Semestre','Nota Final'];
 function qual(v){if(v===''||v==null)return'O';v=+v;return v>=90?'AA':v>=76?'AS':v>=60?'AF':'AI'}
 function norm(s){return (s||'').toUpperCase().replace(/[\.\s]/g,'')}
