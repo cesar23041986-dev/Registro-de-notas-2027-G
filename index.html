@@ -1,8 +1,27 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SISATEMA INGGGL</title>
 <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script><script src="https://cdn.jsdelivr.net/npm/file-saver@2.0.5/dist/FileSaver.min.js"></script>
-<style>body{font-family:Arial;margin:0;background:#07130c;color:#111}header{background:linear-gradient(135deg,#052e16,#000);color:#fff;padding:16px}main{padding:16px;background:#f4f6f4;min-height:80vh}table{border-collapse:collapse;background:#fff;width:100%;font-size:13px}td,th{border:1px solid #ccc;padding:6px}input,select,button{padding:9px;margin:4px;border-radius:8px}button{background:#15803d;color:#fff;border:0;cursor:pointer}.card{background:#fff;padding:16px;border-radius:12px;margin:12px 0;overflow:auto}.login{max-width:380px;margin:60px auto;background:linear-gradient(160deg,#052e16,#000);color:#fff;padding:30px;border-radius:16px;text-align:center}.login input{width:90%}
+<style>body{font-family:Arial;margin:0;background:#004173;color:#111}header{background:linear-gradient(135deg,#004173,#000);color:#fff;padding:16px}main{padding:16px;background:#f4f6f4;min-height:80vh}table{border-collapse:collapse;background:#fff;width:100%;font-size:13px}td,th{border:1px solid #ccc;padding:6px}input,select,button{padding:9px;margin:4px;border-radius:8px}button{background:#004173;color:#fff;border:0;cursor:pointer}.card{background:#fff;padding:16px;border-radius:12px;margin:12px 0;overflow:auto}.login{max-width:380px;margin:60px auto;background:linear-gradient(160deg,#004173,#000);color:#fff;padding:30px;border-radius:16px;text-align:center}.login input{width:90%}
 body{background:linear-gradient(180deg,#b6ffff,#7cdaf9 35%,#fff)}
 .login{margin-top:40px}
+</style><style id="tema-final">
+:root{--c1:#004173;--c2:#0979b0;--c3:#0cb7f2;--c4:#7cdaf9;--c5:#b6ffff}
+body{background:radial-gradient(circle at 15% 0,#0cb7f2 0,transparent 35%),radial-gradient(circle at 90% 20%,#7cdaf9 0,transparent 30%),linear-gradient(160deg,#000 0,#004173 38%,#0979b0 68%,#0cb7f2 100%)!important;background-attachment:fixed!important;color:#fff!important;font-family:Arial,sans-serif;margin:0;min-height:100vh}
+header{background:linear-gradient(90deg,#000,#004173,#0979b0,#0cb7f2)!important;color:#fff!important;padding:16px!important;box-shadow:0 6px 20px rgba(0,0,0,.45);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+main{background:transparent!important;padding:16px}
+.card{background:linear-gradient(145deg,rgba(0,0,0,.88),rgba(0,65,115,.92) 45%,rgba(9,121,176,.90))!important;color:#fff!important;border:1px solid #7cdaf9!important;border-top:7px solid #0cb7f2!important;border-radius:18px!important;padding:16px;margin:12px 0;overflow:auto;box-shadow:0 16px 40px rgba(0,0,0,.55),inset 0 1px 0 rgba(182,255,255,.5)!important}
+.card h3,.card h4,.card b,.card label,h3,h4{color:#b6ffff!important}
+button{background:linear-gradient(135deg,#000,#004173 45%,#0979b0 75%,#0cb7f2)!important;color:#fff!important;border:1px solid #7cdaf9!important;border-radius:11px!important;padding:9px 14px;margin:4px;cursor:pointer;font-weight:700!important;box-shadow:0 5px 14px rgba(0,65,115,.35)!important}
+button:hover{background:linear-gradient(135deg,#0979b0,#0cb7f2,#7cdaf9)!important;color:#000!important}
+input,select{padding:9px;margin:4px;border:1.5px solid #0979b0!important;border-radius:11px!important;background:linear-gradient(180deg,#b6ffff,#eaf9ff)!important;color:#000!important}
+input:focus,select:focus{outline:3px solid #7cdaf9!important;border-color:#0cb7f2!important}
+table{border-collapse:collapse;width:100%;font-size:13px;background:rgba(0,20,40,.55)!important;color:#fff!important}
+table th{background:linear-gradient(180deg,#0979b0,#004173 60%,#000)!important;color:#fff!important;padding:8px;border:1px solid #7cdaf9!important}
+table td{border:1px solid rgba(124,218,249,.6)!important;padding:6px;text-align:center;background:rgba(0,65,115,.45)!important;color:#fff!important}
+tr:nth-child(even) td{background:rgba(9,121,176,.45)!important}tr:hover td{background:rgba(12,183,242,.55)!important;color:#000!important}
+label[style]{background:linear-gradient(135deg,#004173,#0979b0)!important;color:#fff!important;border-color:#7cdaf9!important}
+.login{max-width:400px;margin:50px auto;background:linear-gradient(180deg,#000,#004173 35%,#0979b0 65%,#0cb7f2 88%,#7cdaf9)!important;color:#fff!important;padding:32px;border-radius:22px;text-align:center;border:1px solid #7cdaf9;box-shadow:0 20px 50px rgba(0,0,0,.55)!important}
+.login h1,.login p{color:#fff!important}.login input{width:92%}.login button{width:92%;background:#000!important;border-color:#b6ffff!important;font-size:16px}
+hr{border-color:#7cdaf9!important}
 </style></head><body><div id="app"><div class="login"><h1>SISATEMA</h1><p>Cargando...</p></div></div>
 <script>window.onerror=function(m){document.getElementById('app').innerHTML='<div class=login><h2>SISATEMA</h2><p>'+m+'</p><button onclick="localStorage.clear();location.reload()">Limpiar y recargar</button></div>'};</script>
 <script>window.CONFIG={APPS_SCRIPT_URL:'https://script.google.com/macros/s/AKfycbxsLxigwkp5UpvCK9y084IDzyN6zSyBf2tK7iIgaEOxpOB2z27pdMs1Add5WkX0_94sRA/exec',INSTITUTO:'Instituto Nacional Gaspar García Laviana'};</script><script>const SUBJECTS={7:['LL','LE','TAC','CV','DDM','EEFF','AEP','CCSS','CCNN','MAT'],8:['LL','LE','TAC','CV','DDM','EEFF','AEP','CCSS','CCNN','MAT'],9:['LL','LE','TAC','CV','DDM','EEFF','AEP','CCSS','CCNN','MAT'],10:['LL','LE','CV','DDM','EEFF','AEP','CCSS','QUI','FIS','MAT'],11:['LL','LE','CV','DDM','EEFF','AEP','CCSS','BIO','FIS','MAT']};
